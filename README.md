@@ -1,107 +1,60 @@
-<h2 align="left">
 # Paulo Henrique Mota Durães
 
-### AI Engineer | LLMs · AI Agents · RAG · MCP · Python
+**AI Engineer** · Conversational agents in production · LangGraph · Google ADK · RAG · MCP · Evals
 
-AI Engineer focused on building practical AI applications, intelligent agents and LLM-powered systems.
+I build and run AI agents that solve real business problems, from a loosely defined problem to production.
+Most of my work is conversational agents on WhatsApp and the harness around them: tools, memory, prompts,
+retrieval, multi-agent routing, guardrails, human handoff and evaluations, measured by quality, cost and latency.
 
-I work mainly with:
+[LinkedIn](https://www.linkedin.com/in/phenriquemota/) · [Email](mailto:phmotad@gmail.com) · Montes Claros, Brazil
 
-* 🤖 AI Agents & Agentic Workflows
-* 🧠 LLMs & Generative AI
-* 🔎 RAG & Knowledge Bases
-* 🔌 MCP & Tool Calling
-* 🐍 Python & FastAPI
-* 🕸️ LangGraph
-* 📡 REST APIs & Integrations
-* 📊 Machine Learning & XGBoost
-* 👁️ Computer Vision
-* 🔬 Model Fine-tuning
+---
 
-## Featured Projects
+## What I work on
 
-### 🔥 FireAgent
+**Conversational agents on WhatsApp**
+- Customer-facing agent on WhatsApp (via Blip) and an internal chat, built with Google ADK, Python and FastAPI: orchestration, skills, knowledge base, MCP tools, human handoff and evals.
+- Multi-agent platform on the official WhatsApp Business API: agent triage, block-based flows with a visual editor, HTTP/MCP tools, guardrails, a groundedness checker, versioned configuration with rollback, and per-conversation cost tracking.
 
-AI agent platform focused on connecting LLMs with enterprise data and external tools through secure MCP integrations.
+**Agents and orchestration**
+- Agentic workflows with LangGraph and Google ADK, tool calling, multi-agent systems and MCP servers.
+- Internal corporate assistant with LangGraph that queries company sources and exposes role-specific tools.
 
-**Technologies:** Python · FastAPI · LangGraph · MCP · Google GenAI MCP Toolbox · Keycloak · PostgreSQL
+**Retrieval (RAG)**
+- Hybrid search on PostgreSQL with ParadeDB and pgvector, combining BM25 and vector search through Reciprocal Rank Fusion (RRF).
 
-Key concepts:
+**Evaluation and observability**
+- Eval suites (cases, runs, version comparison), tracing and monitoring with LangSmith, and cost and quality dashboards.
 
-* Agentic workflows
-* Secure tool execution
-* MCP
-* Database integrations
-* Multi-tenant architecture
-* Authentication & authorization
-* Interactive AI interfaces
+**Machine learning**
+- Churn prediction with XGBoost, explained with SHAP and LIME, plus LLM-generated analysis.
+- Computer vision: fine-tuned DeepLabV3 for roof segmentation, with Moondream to detect solar panels, chimneys and skylights.
 
-### 🧠 AI Knowledge Base / RAG
+---
 
-Knowledge base infrastructure for AI applications, enabling LLM-powered systems to retrieve structured information and provide contextual responses.
+## Featured
 
-**Technologies:** Python · RAG · FalkorDB · APIs · LLMs
+### FireAgent — founder
+SaaS that connects ERPs to AI agents, in production with a paying customer. Users query business data and run
+operations in natural language.
+- Multi-tenant gateway in Go, agent in Python (FastAPI + LangGraph), MCP integrations, Windows connector, Vue 3 web chat, Flutter app and admin console; white-label.
+- Per-tool permissions, tenant isolation, and explicit confirmation before any write.
+- Per-tenant evals, skills and guardrails.
 
-### 📈 Churn & Health Score
+### Open source
+- **[googleapis/mcp-toolbox#1011](https://github.com/googleapis/mcp-toolbox/pull/1011)** (merged): added Firebird SQL 2.5+ support to Google's MCP Toolbox for Databases, with a new source, query and SQL execution tools, integration tests and docs.
+- **[FireMemory](https://github.com/phmotad/firememory)**: a local-first semantic memory engine for AI agents, accessed over MCP. Single-file storage, written in Go, distributed through Homebrew and Scoop.
+- **[fire-code](https://github.com/phmotad/fire-code)**: an MCP execution engine for AI coding agents, with persistent memory and Git-traceable changes.
 
-Machine Learning solution for customer churn analysis and health scoring.
+---
 
-**Technologies:** Python · XGBoost · SHAP · Gemini · LLMs
+## Stack
 
-The solution combines behavioral, support, usage and financial data with AI-generated analysis.
-
-### 👁️ Computer Vision
-
-Computer vision pipeline for automated roof segmentation and identification of structural elements.
-
-**Technologies:** Python · DeepLabV3 · Moondream · Fine-tuning · Computer Vision · FastAPI
-
-## Open Source
-
-Contributor to Google's GenAI Toolbox, including work related to Firebird database support and MCP integrations.
-
-## Currently Learning
-
-* Advanced AI Agents
-* Agentic architectures
-* MCP
-* LLM evaluation
-* Production AI systems
-* AI application engineering
-
-## Contact
-
-[LinkedIn](https://linkedin.com/in/phenriquemota)
-..</h2>
-
-###
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=phmotad&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=phmotad&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div>
-
-###
-
-<img align="right" height="150" src="https://avatars.githubusercontent.com/u/183556093?s=400&u=a1d6847d6da6eb40e5948389aa9968df22146b8d&v=4"  />
-
-###
-
-###
-
-<div align="left">
-  <a href="https://www.linkedin.com/in/phenriquemota/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-  <a href="phmotad@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  </a>
-</div>
-
-###
-
-<br clear="both">
-
-<img src="https://github.com/phmotad/PauloMota/blob/output/github-snake.svg" alt="Snake animation" />
-
-###
+| | |
+|---|---|
+| **Agents & LLMs** | LangGraph, Google ADK, MCP, tool calling, multi-agent, guardrails, prompt & context engineering |
+| **Retrieval** | PostgreSQL, ParadeDB, pgvector, BM25, RRF, FalkorDB |
+| **Evaluation** | Evals, LangSmith |
+| **Messaging** | WhatsApp Business API, Blip, Chatwoot |
+| **Models** | Gemini, OpenAI, OpenRouter, XGBoost, SHAP, LIME, DeepLabV3, Moondream |
+| **Engineering** | Python, FastAPI, Go, SQL, Redis, Docker, GitHub Actions, Vue.js, Flutter |
